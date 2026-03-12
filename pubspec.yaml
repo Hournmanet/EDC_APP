@@ -1,0 +1,37 @@
+name: midterm
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  font_awesome_flutter: ^10.7.0
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets example
+  # assets:
+  #   - assets/images/
+
+  # Fonts example
+  # fonts:
+  #   - family: Kantumruy
+  #     fonts:
+  #       - asset: fonts/Kantumruy-Regular.ttf
